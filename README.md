@@ -17,3 +17,7 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt
 ```
 
 When the dependency list changes, rerun the install command.
+
+---
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/S8T3210ISD)
