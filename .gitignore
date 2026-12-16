@@ -1,0 +1,6 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.partial.mp4
+.crop.png
+output/
